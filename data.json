@@ -2710,8 +2710,7 @@
       "date": "2026년 12월 11일 23시"
     },
     "selu": {
-      "count": "53560",
-      "date": "2026년 12월 11일 11시"
+      "error": "Navigation timeout of 30000 ms exceeded"
     }
   }
 ]
